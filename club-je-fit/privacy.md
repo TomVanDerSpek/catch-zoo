@@ -4,17 +4,19 @@ Club Je Fit maakt je loopschema op je iPhone. Je hebt hiervoor geen account nodi
 
 ## Je profiel en je schema
 
-De app bewaart je loopdoel, beschikbare dagen, geplande trainingen, terugblikken en voortgang in het Clubhuis op je apparaat. Je iPhone gebruikt deze gegevens om je schema en je dagadvies te berekenen.
+De app bewaart je loopdoel, beschikbare dagen, andere activiteiten, geplande trainingen, dagchecks en terugblikken op je apparaat. Je kunt bij een dagcheck aangeven hoe je je voelt, bijvoorbeeld hoeveel energie of spierpijn je hebt. Je iPhone gebruikt je profiel en je antwoorden om je schema en dagadvies te berekenen. Ook je voortgang in het Clubhuis blijft op je apparaat.
 
 ## Gegevens uit Apple Gezondheid
 
-Je kiest zelf welke gegevens Club Je Fit mag lezen. De app gebruikt trainingen, afstand, duur en hartslag om je loopprestaties te tonen. VO₂max-metingen laten zien hoe je conditie verandert. Rusthartslag, hartslagvariabiliteit, inspanningsscores en optionele slaapgegevens geven context bij je herstel. Het Wandelbakje gebruikt je loop- en wandelafstand om punten bij te houden.
+Je kiest zelf welke gegevens Club Je Fit mag lezen. De app gebruikt trainingen, afstand, duur, snelheid en hartslag om je schema te maken, trainingen te vergelijken en je hartslagzones te berekenen. VO₂max-metingen laten zien hoe je conditie verandert. Rusthartslag, hartslagvariabiliteit, inspanningsscores en optionele slaapgegevens geven context bij je herstel. Ontbreekt een inspanningsscore, dan kan de app je inspanning op basis van je hartslag schatten. Die schatting blijft op je toestel. In het Clubhuis leveren trainingen routepunten op. Het Wandelbakje gebruikt je loop- en wandelafstand om extra punten bij te houden.
 
 Schakel je de vergelijking met leeftijdsgenoten in, dan kan de app je geboortedatum en geslacht uit Apple Gezondheid gebruiken voor die vergelijking. Voor het bekijken van de GPS-route van een opgenomen training vraagt de app apart toestemming. Tijdens het bekijken laadt de app de coördinaten in het geheugen.
 
 ## Op je Apple Watch
 
-Je kunt een geplande training op je gekoppelde Apple Watch laten klaarzetten. Neem je een survivalrun op, dan kan je horloge tijdens de training je hartslag en, met locatietoestemming, je afstand en route registreren. Kies je voor bewaren, dan schrijft de Watch-app de training en de beschikbare metingen met jouw toestemming naar Apple Gezondheid.
+Je kunt geplande looptrainingen laten klaarzetten in Work-out op je gekoppelde Apple Watch. Start je een survivalrun in Club Je Fit, dan kan je horloge je hartslag en, met locatietoestemming, je afstand en route registreren.
+
+Je Watch gebruikt tijdens de opname je polsbewegingen en de beschikbare gps-snelheid om het begin en einde van hinderniscombi’s te schatten. Je horloge verwerkt de bewegingsmetingen zelf en bewaart de tussenstand tijdelijk om een onderbroken opname te kunnen hervatten. Bij het opslaan schrijft de Watch-app de training, de beschikbare metingen, de route en de geschatte tijdvakken met jouw toestemming naar Apple Gezondheid. Pas je de tijdvakken achteraf aan, dan blijven je correcties op je iPhone. De oorspronkelijke training in Gezondheid blijft intact.
 
 ## Toegang wijzigen en gegevens verwijderen
 
