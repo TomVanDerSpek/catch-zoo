@@ -22,10 +22,16 @@ Je Watch gebruikt tijdens de opname je polsbewegingen en de beschikbare gps-snel
 
 In de Gezondheid-app kun je per gegevenstype de toegang van Club Je Fit aanpassen of intrekken. Daar kun je ook een eerder opgeslagen training of route verwijderen. Met ‘Verwijder app’ op je apparaat wis je de lokale appgegevens op dat apparaat. Trainingen en metingen in Apple Gezondheid beheer je afzonderlijk. Voor synchronisatie en reservekopieën gelden je instellingen bij Apple.
 
+## Feedback over de app
+
+Via **Profiel → Feedback geven** kun je een idee delen of een probleem melden. Pas als je op **Feedback versturen** tikt, stuurt de app je bericht, de gekozen categorie en de appversie naar een privékanaal van de ontwikkelaar in Slack. De ontwikkelaar gebruikt deze informatie om je melding te onderzoeken en de app te verbeteren. De app voegt geen profielgegevens, trainingen of gegevens uit Apple Gezondheid toe. Vermeld zelf ook geen persoonlijke of medische gegevens.
+
+Als je de app verwijdert, blijft je verstuurde bericht in Slack staan. Wil je het laten verwijderen? Mail dan de ontwikkelaar met de datum en een korte omschrijving van je bericht.
+
 ## Contact over je privacy
 
 Mail Tom van der Spek als je een vraag hebt of wilt dat je eerdere supportberichten worden verwijderd. Als je mailt, worden je e-mailadres en de inhoud van je bericht gebruikt om je vraag te beantwoorden en eventuele vervolgvragen af te handelen. Je hoeft geen gezondheidsmetingen of route mee te sturen. [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
 
 Deze openbare pagina staat op GitHub. Bij een bezoek verwerkt GitHub gegevens over dat bezoek volgens zijn eigen privacyverklaring. [Privacyverklaring van GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-Geldig voor Club Je Fit 1.0. [Hulp bij Club Je Fit](./support.md)
+Geldig voor Club Je Fit 1.0 en 1.0.1. De feedbackfunctie is beschikbaar vanaf 1.0.1. [Hulp bij Club Je Fit](./support.md)
