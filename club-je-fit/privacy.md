@@ -10,7 +10,13 @@ De app bewaart je loopdoel, beschikbare dagen, andere activiteiten, geplande tra
 
 Je kiest zelf welke gegevens Club Je Fit mag lezen. De app gebruikt trainingen, afstand, duur, snelheid en hartslag om je schema te maken, trainingen te vergelijken en je hartslagzones te berekenen. VO₂max-metingen laten zien hoe je conditie verandert. Rusthartslag, hartslagvariabiliteit, inspanningsscores en optionele slaapgegevens geven context bij je herstel. Ontbreekt een inspanningsscore, dan kan de app je inspanning op basis van je hartslag schatten. Die schatting blijft op je toestel. In het Clubhuis leveren trainingen routepunten op. Het Wandelbakje gebruikt je loop- en wandelafstand om extra punten bij te houden.
 
-Schakel je de vergelijking met leeftijdsgenoten in, dan kan de app je geboortedatum en geslacht uit Apple Gezondheid gebruiken voor die vergelijking. Voor het bekijken van de GPS-route van een opgenomen training vraagt de app apart toestemming. Tijdens het bekijken laadt de app de coördinaten in het geheugen.
+Schakel je de vergelijking met leeftijdsgenoten in, dan kan de app je geboortedatum en geslacht uit Apple Gezondheid gebruiken voor die vergelijking. Voor de medaillekast gebruikt de app je leeftijd als je geboortedatum beschikbaar is. Je kunt ook zelf een leeftijdsgroep kiezen. De vergelijkingen gebeuren op je apparaat.
+
+Voor het bekijken van de GPS-route van een opgenomen training vraagt de app apart toestemming. Tijdens het bekijken laadt de app de coördinaten in het geheugen.
+
+## Siri en Opdrachten
+
+Als de toegang aanstaat, kan je iPhone de activiteit en de dag van een geopende training herkennen. Bij een opdracht deelt de app met het systeem ook de starttijd, duur en afstand als die beschikbaar zijn. Hartslag, route en notities blijven daarbij buiten beschouwing. Je kunt de toegang uitschakelen via **Profiel → Privacy → Siri en Opdrachten**.
 
 ## Op je Apple Watch
 
@@ -28,10 +34,28 @@ Via **Profiel → Feedback geven** kun je een idee delen of een probleem melden.
 
 Als je de app verwijdert, blijft je verstuurde bericht in Slack staan. Wil je het laten verwijderen? Mail dan de ontwikkelaar met de datum en een korte omschrijving van je bericht.
 
+## Vrijwillige proef met de planner
+
+Deze proef geldt alleen voor de iPhone-versie die op het welkomstscherm **Help ons de planning te verbeteren** aanbiedt. De hele app werkt ook als je overslaat. De keuze staat los van Apple Gezondheid, het Clubhuis en diagnostiek bij Apple.
+
+Als je **Ik doe mee** kiest, begint de meting zodra je je eerste plan instelt. De meting duurt veertien dagen. Begin je niet binnen zeven dagen, dan vervalt je keuze.
+
+Tom van der Spek wil weten waar het instellen lastig is en of lopers hun planning terugvinden. Via Google Analytics voor Firebase meten we de start, het bereiken en afronden van *Je week*, het bewaren van het profiel en je bezoeken aan vier tabbladen. We tellen ook of je in beide weken een geplande training opent, met minstens 24 uur tussen die twee momenten. We delen de startweek en de appversie. Met Firebase Remote Config kunnen we twee versies van een uitleg vergelijken.
+
+Google verwerkt onder meer installatiecodes, tijdstippen, sessies, toestelgegevens en een globale locatie op basis van het IP-adres. Gegevens kunnen buiten de EU worden verwerkt. We gebruiken deze meting niet voor advertenties. We voegen geen antwoorden, trainingen, routes, gezondheidswaarden of feedbackberichten aan de meetgegevens toe.
+
+Je kunt daarnaast zelf kiezen of je technische crashrapporten wilt delen. Dit staat standaard uit. Als je het aanzet, kan Firebase Crashlytics bij een volgende appstart tijdens de proef informatie ontvangen over het toestel, de fout en de plek in de code.
+
+Je kunt je toestemming intrekken via **Profiel → Privacy → Stop de meting** of via de deelnameknop op het welkomstscherm. Daarmee stopt ook het delen van crashrapporten. Stoppen verwijdert eerder verstuurde gegevens niet bij Google. Voor inzage, correctie, verwijdering of bezwaar kun je contact opnemen met de ontwikkelaar. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.
+
+[Google Analytics](https://support.google.com/analytics/answer/7667196?hl=nl) is voor deze proef ingesteld op twee maanden voor gebeurtenisgegevens en veertien maanden voor gebruikersgegevens. Bij nieuwe activiteit begint de termijn voor de gebruikerscode opnieuw. Samengevoegde rapporten kunnen langer beschikbaar blijven. Zie ook [hoe Google gegevens voor Firebase verwerkt en bewaart](https://firebase.google.com/support/privacy).
+
 ## Contact over je privacy
 
 Mail Tom van der Spek als je een vraag hebt of wilt dat je eerdere supportberichten worden verwijderd. Als je mailt, worden je e-mailadres en de inhoud van je bericht gebruikt om je vraag te beantwoorden en eventuele vervolgvragen af te handelen. Je hoeft geen gezondheidsmetingen of route mee te sturen. [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
 
 Deze openbare pagina staat op GitHub. Bij een bezoek verwerkt GitHub gegevens over dat bezoek volgens zijn eigen privacyverklaring. [Privacyverklaring van GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-Geldig voor Club Je Fit 1.0 en 1.0.1. De feedbackfunctie is beschikbaar vanaf 1.0.1. [Hulp bij Club Je Fit](./support.md)
+Geldig voor Club Je Fit 1.0, 1.0.1 en de TestFlight-versie 1.0.2. Feedback geven kan vanaf 1.0.1. De vrijwillige proef met de planner is alleen beschikbaar in de TestFlight-versie van 1.0.2.
+
+[Hulp bij Club Je Fit](./support.md)
