@@ -1,6 +1,6 @@
 # FoldGift · Privacy
 
-[Nederlands](#nl) · [English](#en) · [Deutsch](#de) · [Français](#fr) · [Español](#es) · [Italiano](#it)
+[Nederlands](#nl) · [English](#en) · [Deutsch](#de) · [Français](#fr) · [Español](#es) · [Italiano](#it) · [Português](#pt) · [日本語](#ja) · [繁體中文](#zh-Hant) · [한국어](#ko) · [Polski](#pl) · [Türkçe](#tr) · [Svenska](#sv) · [العربية](#ar) · [Русский](#ru)
 
 ---
 
@@ -169,3 +169,255 @@ Scrivi allo sviluppatore se hai domande sui tuoi dati o se vuoi che eliminiamo i
 Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
 
 [Assistenza e domande sulla privacy](./support.md#it)
+
+---
+
+<a name="pt"></a>
+
+## Política de privacidade
+
+Pode seguir as lições sem internet e sem conta do FoldGift. O responsável pelo FoldGift não recolhe dados pessoais através do app. O FoldGift não contém anúncios nem ferramentas de rastreamento ou análise.
+
+### O que fica guardado?
+
+O FoldGift usa o idioma e a região do dispositivo para sugerir um idioma e uma moeda. Para continuar de onde parou, ficam guardados no dispositivo o idioma escolhido, os favoritos, os modelos concluídos, a última nota e uma posição por modelo. O app não partilha esses dados com ninguém.
+
+### Como apagar os meus dados?
+
+Toque de novo no coração para remover um favorito. Ao concluir um modelo, a posição guardada é apagada. Para apagar todo o progresso e as preferências locais, elimine o app e os seus dados. As cópias de segurança do dispositivo podem conservar esses dados.
+
+### FoldGift Premium
+
+A Apple fornece os preços e processa as compras e os pedidos de restauro pela App Store. O FoldGift verifica no dispositivo se o Premium está ativo. O app não recebe dados de pagamento. Apagar o app não altera o histórico de compras da Apple. Consulte [App Store e privacidade](https://www.apple.com/legal/privacy/data/pt/app-store/).
+
+### Questões de privacidade
+
+Se tiver dúvidas sobre os seus dados ou quiser apagar mensagens anteriores, envie um e-mail ao responsável pelo FoldGift. Usamos o seu endereço de e-mail e o conteúdo da mensagem para responder à questão e dar seguimento ao pedido.
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[Ajuda e questões de privacidade](./support.md#pt)
+
+---
+
+<a name="ja"></a>
+
+## プライバシーポリシー
+
+折り方のレッスンは、FoldGiftのアカウントがなくてもオフラインで利用できます。開発者はアプリを通じて個人情報を収集しません。FoldGiftには広告、トラッカー、分析ツールはありません。
+
+### アプリには何が保存されますか？
+
+FoldGiftは、デバイスの言語と地域の設定をもとに言語と通貨を提案します。続きから折れるよう、選んだ言語、お気に入り、完成した作品、最後に使ったお札、作品ごとに1か所の中断位置をデバイスに保存します。これらの情報を外部と共有することはありません。
+
+### データを削除するには？
+
+お気に入りから削除するには、ハートをもう一度タップします。作品を完成させると、中断位置が消去されます。アプリとそのデータを削除すると、デバイス上のすべての進み具合と設定が消去されます。デバイスのバックアップにはコピーが残ることがあります。
+
+### FoldGift Premium
+
+AppleがApp Storeを通じて価格を提示し、購入と復元を処理します。FoldGiftはPremiumが有効かどうかをデバイス上で確認します。アプリが支払い情報を受け取ることはありません。アプリを削除してもAppleの購入履歴は残ります。 [App Storeとプライバシー](https://www.apple.com/legal/privacy/data/ja/app-store/)
+
+### プライバシーに関するお問い合わせ
+
+データに関するご質問や、以前のメールの削除をご希望の場合は、開発者にメールでご連絡ください。ご質問への回答とその後のやりとりのために、メールアドレスとメッセージの内容を使用します。
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[サポートとプライバシーに関するお問い合わせ](./support.md#ja)
+
+---
+
+<a name="zh-Hant"></a>
+
+## 隱私權政策
+
+無需 FoldGift 帳號即可離線使用摺紙課程。開發者不會透過 App 蒐集個人資料。FoldGift 沒有廣告、追蹤器或分析工具。
+
+### App 會儲存哪些資料？
+
+FoldGift 會依照裝置的語言與地區設定建議語言和幣別。為了讓您接續上次的進度，App 會在裝置上儲存您選擇的語言、我的最愛、已完成的作品、上次使用的紙鈔，以及每件作品的一個暫停位置。App 不會與任何人分享這些資料。
+
+### 如何刪除資料？
+
+再點一次愛心即可從我的最愛移除作品。完成作品後，已儲存的暫停位置就會清除。刪除 App 及其資料即可清除本機所有進度和設定。裝置備份中可能仍保有副本。
+
+### FoldGift Premium
+
+Apple 透過 App Store 提供價格，並處理購買與回復購買項目。FoldGift 會在裝置上確認 Premium 是否已啟用。App 不會收到付款資料。刪除 App 不會影響您在 Apple 的購買紀錄。 [App Store 與隱私權](https://www.apple.com/legal/privacy/data/zh-tw/app-store/)
+
+### 隱私權相關問題
+
+如對個人資料有疑問，或想刪除先前的來信，請寄電子郵件給開發者。我們會使用您的電子郵件地址及來信內容來回覆問題並處理後續事宜。
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[支援與隱私權問題](./support.md#zh-Hant)
+
+---
+
+<a name="ko"></a>
+
+## 개인정보 처리방침
+
+FoldGift 계정 없이 오프라인으로 종이접기 수업을 이용할 수 있습니다. 개발자는 앱을 통해 개인정보를 수집하지 않습니다. FoldGift에는 광고, 추적 도구 및 분석 도구가 없습니다.
+
+### 앱에는 어떤 정보가 저장되나요?
+
+FoldGift는 기기의 언어와 지역 설정을 바탕으로 언어와 통화를 제안합니다. 이어서 접을 수 있도록 선택한 언어, 즐겨찾기, 완성한 작품, 마지막으로 사용한 지폐, 작품별 진행 위치 한 곳을 기기에 저장합니다. 앱은 이 정보를 누구와도 공유하지 않습니다.
+
+### 데이터는 어떻게 삭제하나요?
+
+하트를 다시 탭하면 즐겨찾기에서 삭제됩니다. 작품을 완성하면 저장된 진행 위치가 지워집니다. 앱과 앱 데이터를 삭제하면 기기에 저장된 모든 진행 상황과 설정이 지워집니다. 기기 백업에는 사본이 남아 있을 수 있습니다.
+
+### FoldGift Premium
+
+Apple은 App Store를 통해 가격을 제공하고 구매 및 복원을 처리합니다. FoldGift는 기기에서 Premium 활성화 여부를 확인합니다. 앱은 결제 정보를 받지 않습니다. 앱을 삭제해도 Apple 구입 내역은 그대로 남습니다. [App Store 및 개인정보 보호](https://www.apple.com/legal/privacy/data/ko/app-store/)
+
+### 개인정보 관련 문의
+
+데이터 관련 질문이 있거나 이전 메시지 삭제를 원하시면 개발자에게 이메일을 보내 주세요. 문의에 답변하고 후속 요청을 처리하기 위해 이메일 주소와 메시지 내용을 사용합니다.
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[지원 및 개인정보 관련 문의](./support.md#ko)
+
+---
+
+<a name="pl"></a>
+
+## Polityka prywatności
+
+Z lekcji możesz korzystać offline bez konta FoldGift. Deweloper nie zbiera danych osobowych za pośrednictwem aplikacji. FoldGift nie zawiera reklam, mechanizmów śledzących ani narzędzi analitycznych.
+
+### Co zapisuje aplikacja?
+
+Na podstawie języka i regionu urządzenia FoldGift proponuje język i walutę. Aby ułatwić powrót do zajęć, aplikacja zapisuje na urządzeniu wybrany język, ulubione i ukończone modele, ostatni banknot oraz jedną pozycję w każdym modelu. Nikomu nie udostępnia tych informacji.
+
+### Jak usunąć swoje dane?
+
+Ponownie stuknij serce, aby usunąć model z ulubionych. Ukończenie modelu usuwa zapisaną pozycję. Usuń aplikację wraz z danymi, aby wymazać wszystkie lokalne postępy i ustawienia. Kopia może pozostać w backupach urządzenia.
+
+### FoldGift Premium
+
+Apple podaje ceny oraz obsługuje zakupy i ich odtwarzanie w App Store. FoldGift sprawdza na urządzeniu, czy Premium jest aktywne. Aplikacja nie otrzymuje danych płatniczych. Usunięcie aplikacji nie zmienia historii zakupów w Apple. Zobacz [App Store a prywatność](https://www.apple.com/legal/privacy/data/pl/app-store/).
+
+### Pytania o prywatność
+
+Jeśli masz pytanie o swoje dane lub chcesz usunąć wcześniejsze wiadomości, napisz do dewelopera. Twój adres e-mail i treść wiadomości służą do udzielenia odpowiedzi i prowadzenia dalszej korespondencji.
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[Pomoc i pytania o prywatność](./support.md#pl)
+
+---
+
+<a name="tr"></a>
+
+## Gizlilik politikası
+
+Dersleri FoldGift hesabı olmadan çevrimdışı takip edebilirsin. Geliştirici uygulama aracılığıyla kişisel veri toplamaz. FoldGift’te reklam, takip veya analiz aracı yoktur.
+
+### Uygulama neleri kaydeder?
+
+FoldGift, aygıtının diline ve bölgesine göre bir dil ve para birimi önerir. Kaldığın yerden devam edebilmen için dil seçimin, favorilerin, tamamladığın modeller, son banknotun ve her modelde kaldığın tek bir nokta aygıtına kaydedilir. Uygulama bu bilgileri kimseyle paylaşmaz.
+
+### Verilerimi nasıl silerim?
+
+Bir modeli favorilerden çıkarmak için kalbe tekrar dokun. Modeli bitirdiğinde kayıtlı konumu silinir. Tüm yerel ilerlemeyi ve ayarları silmek için uygulamayı verileriyle birlikte sil. Aygıt yedeklerinde bir kopya kalabilir.
+
+### FoldGift Premium
+
+Apple, App Store üzerinden fiyatları sunar, satın alma ve geri yükleme işlemlerini yürütür. FoldGift, Premium’un etkin olup olmadığını aygıtında kontrol eder. Uygulama ödeme bilgilerini almaz. Uygulamayı silmek Apple’daki satın alma geçmişini etkilemez. Ayrıntılar için bkz. [App Store ve Gizlilik](https://www.apple.com/legal/privacy/data/tr/app-store/).
+
+### Gizlilikle ilgili sorular
+
+Verilerinle ilgili soruların varsa veya önceki mesajlarının silinmesini istiyorsan geliştiriciye e-posta gönder. E-posta adresini ve mesajının içeriğini sorunu yanıtlamak ve gerektiğinde yazışmayı sürdürmek için kullanırız.
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[Destek ve gizlilikle ilgili sorular](./support.md#tr)
+
+---
+
+<a name="sv"></a>
+
+## Integritetspolicy
+
+Du kan följa viklektionerna offline utan ett FoldGift-konto. Utvecklaren samlar inte in några personuppgifter via appen. FoldGift innehåller ingen reklam och inga spårnings- eller analysverktyg.
+
+### Vad sparar appen?
+
+FoldGift använder enhetens språk och region för att föreslå språk och valuta. För att du ska kunna fortsätta där du slutade sparar appen ditt språkval, dina favoriter, färdiga modeller, den senaste sedeln och en position per modell på din enhet. Appen delar inte de här uppgifterna med någon.
+
+### Hur raderar jag mina uppgifter?
+
+Tryck på hjärtat igen för att ta bort en favorit. När du slutför en modell raderas den sparade positionen. Radera appen och dess data för att ta bort alla lokala framsteg och inställningar. Det kan fortfarande finnas en kopia i enhetens säkerhetskopior.
+
+### FoldGift Premium
+
+Apple tillhandahåller priser och hanterar köp och återskapande av köp via App Store. FoldGift kontrollerar på din enhet om Premium är aktivt. Appen får inga betalningsuppgifter. Din köphistorik hos Apple finns kvar om du raderar appen. Läs mer om [App Store och integritet](https://www.apple.com/legal/privacy/data/sv/app-store/).
+
+### Frågor om integritet
+
+Mejla utvecklaren om du har frågor om dina uppgifter eller vill att tidigare meddelanden ska tas bort. Vi använder din mejladress och innehållet i ditt meddelande för att besvara din fråga och hantera eventuella följdfrågor.
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[Hjälp och frågor om integritet](./support.md#sv)
+
+---
+
+<a name="ar"></a>
+
+## سياسة الخصوصية
+
+يمكنك متابعة دروس الطي دون إنترنت ودون حساب في FoldGift. لا يجمع المطوّر أي بيانات شخصية عبر التطبيق. ولا يحتوي FoldGift على إعلانات أو أدوات تتبّع أو تحليل.
+
+### ماذا يحفظ التطبيق؟
+
+يستخدم FoldGift لغة جهازك ومنطقته لاقتراح لغة وعملة. كي تتمكن من المتابعة من حيث توقفت، يحفظ التطبيق على جهازك اللغة المختارة والمفضلة والتصاميم المكتملة وآخر ورقة نقدية وموضعًا واحدًا لكل تصميم. لا يشارك التطبيق هذه المعلومات مع أي جهة.
+
+### كيف أحذف بياناتي؟
+
+اضغط على القلب مجددًا لإزالة تصميم من المفضلة. عند إكمال تصميم يُحذف موضعه المحفوظ. احذف التطبيق وبياناته لمسح كل التقدّم والإعدادات المحلية. قد تبقى نسخة ضمن النسخ الاحتياطية للجهاز.
+
+### FoldGift Premium
+
+توفّر Apple الأسعار وتتولى عمليات الشراء والاستعادة عبر App Store. يتحقّق FoldGift على جهازك من تفعيل Premium. لا يتلقّى التطبيق أي بيانات دفع. يظل سجل مشترياتك لدى Apple محفوظًا بعد حذف التطبيق. راجع [خصوصية App Store](https://www.apple.com/legal/privacy/data/ar/app-store/).
+
+### أسئلة حول الخصوصية
+
+راسل المطوّر عبر البريد الإلكتروني إذا كان لديك سؤال حول بياناتك أو كنت ترغب في حذف رسائل سابقة. نستخدم عنوان بريدك الإلكتروني ومحتوى رسالتك للإجابة عن سؤالك ومتابعة طلبك.
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[الدعم وأسئلة الخصوصية](./support.md#ar)
+
+---
+
+<a name="ru"></a>
+
+## Политика конфиденциальности
+
+Уроки доступны без интернета и учётной записи FoldGift. Разработчик не собирает персональные данные через приложение. В FoldGift нет рекламы, трекеров и средств аналитики.
+
+### Что сохраняет приложение?
+
+FoldGift предлагает язык и валюту с учётом языка и региона устройства. Чтобы вы могли продолжить с места остановки, приложение сохраняет на устройстве выбранный язык, избранное, готовые модели, последнюю купюру и одну позицию для каждой модели. Приложение никому не передаёт эти сведения.
+
+### Как удалить мои данные?
+
+Снова нажмите на сердечко, чтобы убрать модель из избранного. Когда вы закончите модель, сохранённая позиция исчезнет. Удалите приложение вместе с данными, чтобы стереть с устройства весь прогресс и настройки. Копии могут остаться в резервных копиях устройства.
+
+### FoldGift Premium
+
+Apple предоставляет цены, обрабатывает покупки и восстанавливает их через App Store. FoldGift проверяет на устройстве, активен ли Premium. Приложение не получает платёжные данные. Удаление приложения не влияет на историю покупок в Apple. См. [App Store и конфиденциальность](https://www.apple.com/legal/privacy/data/ru/app-store/).
+
+### Вопросы о конфиденциальности
+
+Чтобы задать вопрос о своих данных или попросить удалить предыдущие сообщения, напишите разработчику. Мы используем ваш адрес электронной почты и текст сообщения для ответа и дальнейшей переписки.
+
+Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com)
+
+[Поддержка и вопросы о конфиденциальности](./support.md#ru)
