@@ -1,7 +1,7 @@
 # Privacyverklaring van PollenUur
 
-> **PollenUur vanaf build 8 · 25 december 2026**  
-> Gebruik je versie 1.0 (6)? Lees dan [de eerdere tekst voor build 6](https://github.com/TomVanDerSpek/catch-zoo/blob/d7a01d6f8bd15da9216335aedfe74f62db772706/pollenuur/privacy.md). De uitleg hieronder hoort bij de versie met lokale plaatsnamen en CAMS.
+> **PollenUur vanaf build 9 · 25 december 2026**  
+> Gebruik je een eerdere versie? Lees de tekst voor [build 8](https://github.com/TomVanDerSpek/catch-zoo/blob/0db83eba3112e8baeb8c1f4495f51ea3e6f7b376/pollenuur/privacy.md) of [build 6](https://github.com/TomVanDerSpek/catch-zoo/blob/d7a01d6f8bd15da9216335aedfe74f62db772706/pollenuur/privacy.md).
 
 PollenUur is een iPhone-app van Tom van der Spek. Je kunt zonder account een plaats in Europees Nederland kiezen en de pollenverwachting bekijken. Je dagboek staat op je iPhone. Je kunt zelf een kopie maken. De app en widget downloaden hetzelfde landelijke bestand voor pollen en luchtkwaliteit via Cloudflare Pages. Voor het weer stuurt de iPhone-app de afgeronde coördinaten van een plaats, regio of kaartpunt naar Apple Weather. Je kunt locatietoegang uit laten staan.
 
@@ -51,11 +51,18 @@ Je iPhone plant de meldingen lokaal. Afhankelijk van je instellingen kunnen een 
 
 **Live activiteit.** Als je een wandeling start, krijgt iOS de plaatsnaam, begin- en eindtijd en berekende pollenniveaus voor de komende uren. De plaatsnaam, het niveau en de resterende tijd kunnen op het toegangsscherm en in de Dynamic Island verschijnen. De activiteit krijgt geen coördinaten of dagboekgegevens. De app gebruikt de verwachting voor de startplaats en legt geen wandelroute vast. De kaart kan na afloop zichtbaar blijven totdat je de app weer opent.
 
+## Apple Watch en wijzerplaat
+
+Als je PollenUur op een gekoppelde Apple Watch installeert, stuurt de iPhone via WatchConnectivity een samenvatting naar je horloge. Die bevat de naam van je vaste plaats, de verwachte niveaus per uur, waar beschikbaar de belangrijkste pollensoort per uur, tijdstippen en je meldingsdrempel. Je actuele locatie, coördinaten, volledige soortkeuze en dagboek gaan niet mee.
+
+De Watch-app en de complicatie delen op je horloge een beveiligd bestand buiten de reservekopie. Een nieuwe samenvatting vervangt de vorige. Na 24 uur vanaf het ophalen op de iPhone gelden de uurwaarden als verouderd, ook als het bestand nog op het horloge staat. Het horloge onthoudt afzonderlijk of je drempelmeldingen hebt ingeschakeld. De naam van je vaste plaats kan op de wijzerplaat verschijnen.
+
 ## Je gegevens beheren
 
 - **Locatie uitzetten.** Tik op **Vandaag** op de plaatsnaam en kies **Onderweg**. Zet zowel **Volg mijn locatie** als **Waarschuw onderweg** uit. Je kunt de toegang ook intrekken via **Instellingen → Privacy en beveiliging → Locatievoorzieningen → PollenUur**. De verwachting voor je vaste plaats blijft beschikbaar.
 - **Meldingen en widgets aanpassen.** Schakel de ochtendmelding en de waarschuwing bij stijging uit via de bel op **Vandaag**. Pas in de iPhone-instellingen de voorvertoningen van meldingen aan. Je kunt widgets van je scherm verwijderen.
 - **Wandeling beëindigen.** Tik in de app of op de live activiteit op **Stop wandeling**. Je kunt live activiteiten voor PollenUur ook uitzetten in de instellingen van de iPhone.
+- **Apple Watch aanpassen.** Zet **Drempelmelding** uit op je horloge of verwijder de complicatie van de wijzerplaat. Om de overdracht te stoppen, verwijder je PollenUur ook van je horloge.
 - **Favorieten wissen.** Tik in de plaatskiezer nogmaals op de ster om een favoriet en het persoonlijke label te verwijderen. Kies een andere plaats om je vaste plaats te wijzigen.
 - **Dagboek aanpassen of wissen.** Open de registratie in **Dagboek**. Pas die aan en tik op **Bewaar** of kies **Registratie verwijderen → Verwijderen**. Om de lokale appgegevens op je iPhone te wissen, verwijder je de app daar volledig. Alleen de app opruimen of van het beginscherm halen laat gegevens staan.
 

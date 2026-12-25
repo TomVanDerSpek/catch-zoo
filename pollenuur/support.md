@@ -1,7 +1,7 @@
 # Hulp bij PollenUur
 
-> **PollenUur vanaf build 8 · 25 december 2026**  
-> Gebruik je versie 1.0 (6)? Lees dan [de eerdere tekst voor build 6](https://github.com/TomVanDerSpek/catch-zoo/blob/d7a01d6f8bd15da9216335aedfe74f62db772706/pollenuur/support.md). De uitleg hieronder hoort bij de versie met lokale plaatsnamen en CAMS.
+> **PollenUur vanaf build 9 · 25 december 2026**  
+> Gebruik je een eerdere versie? Lees de tekst voor [build 8](https://github.com/TomVanDerSpek/catch-zoo/blob/0db83eba3112e8baeb8c1f4495f51ea3e6f7b376/pollenuur/support.md) of [build 6](https://github.com/TomVanDerSpek/catch-zoo/blob/d7a01d6f8bd15da9216335aedfe74f62db772706/pollenuur/support.md).
 
 Met PollenUur vergelijk je de verwachte pollendruk per uur voor Nederlandse plaatsen. Je kunt meteen beginnen, ook zonder account of locatietoegang.
 
@@ -76,6 +76,14 @@ Open **Vandaag → Widgets** voor voorbeelden op het beginscherm en het toegangs
 Tik bij **Vandaag** op **Wandeling**. Controleer de plaats, kies 30, 60, 90 of 120 minuten en tik op **Start wandeling**. Je hebt een actuele verwachting nodig. Controleer bij problemen of live activiteiten voor PollenUur zijn toegestaan.
 
 De live activiteit toont de resterende tijd en de verwachte pollendruk voor je startplaats. Ze houdt geen route bij. Je plaatsnaam kan zichtbaar zijn op het toegangsscherm. Open PollenUur opnieuw als de uurwaarde verdwijnt of de kaart na afloop nog zichtbaar is. Met **Stop wandeling** beëindig je de activiteit eerder.
+
+## Hoe gebruik ik PollenUur op mijn Apple Watch?
+
+Installeer PollenUur op je gekoppelde Apple Watch met watchOS 10 of hoger. Open **Vandaag → Apple Watch** op de iPhone en controleer je vaste plaats en de verbinding. Vernieuw de verwachting op je iPhone en tik op je horloge op **Sync met iPhone**. De uurwaarden blijven maximaal 24 uur bruikbaar vanaf het ophalen op de iPhone. Opnieuw synchroniseren verlengt deze termijn niet.
+
+Voeg op een geschikte wijzerplaat de complicatie **Pollendruk** toe. De ronde variant toont het niveau van 1 tot 6. De rechthoekige toont ook je vaste plaats en, als de waarde beschikbaar is, het volgende uur.
+
+Zet op het horloge **Drempelmelding** aan en sta meldingen toe als je een waarschuwing wilt bij een stijging. De verwachting voor je vaste plaats moet van het ene op het volgende uur van onder je drempel naar die drempel of hoger gaan. Kies de drempel op je iPhone bij **Onderweg**. Waarschuwingen bij verplaatsingen hebben een eigen schakelaar.
 
 ## Kan ik mijn dagboek aanpassen of terughalen?
 
