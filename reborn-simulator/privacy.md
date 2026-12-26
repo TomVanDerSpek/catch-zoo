@@ -1,29 +1,37 @@
 # Reborn Simulator privacy policy
 
-Last updated December 24, 2026
+Last updated December 26, 2026
 
-Reborn Simulator is an iPhone app by Tom van der Spek. You can play offline without an account. The app does not send your doll profiles, play settings or care log to the developer or other companies. It has no ads, analytics tools or tracking.
+Reborn Simulator is an iPhone app by Tom van der Spek. You can play offline without an account. The app does not send your doll profiles, photos, play settings, care log or saved memories to the developer or other companies. It has no ads, analytics tools or tracking.
 
 [Your choices](#your-choices) · [Contact and privacy rights](#contact-and-privacy-rights) · [Reborn Simulator support](support.md)
 
 ## What stays on your iPhone
 
-**Doll profiles and preferences.** The app saves the names and age groups you choose for your dolls, which dolls you select, and your play, sound and alert settings. These remain on your iPhone until you change them or delete the app. You can use the example names throughout.
+**Doll profiles and preferences.** You can keep the example names or choose your own. The app saves each doll’s name, age group and personality, along with which dolls you select. It remembers whether you dismissed the welcome guide and whether to keep the screen awake during play. It also saves your routine, pace, timer, sound, vibration and alert settings. These stay on your iPhone until you change them or delete the app.
+
+**Optional photos.** The system photo picker lets you choose an image without giving the app access to your entire library. The app saves a small square copy with your doll’s profile. It discards the original image metadata, including location information. The app does not upload photos or attach them to notifications.
 
 **Session and care log.** To restore your session and show your care log, the app saves each doll’s requests, your responses, their timing and whether you paused. The log can include the names used during that session. Starting a new session replaces the previous session and its log.
 
+**Memory book.** The app adds an entry only when you choose **Save this memory**. Each entry keeps the date and time, routine, doll names, age groups and a count of each activity you completed. If the dolls have profile photos, you can choose **Save without photos** or **Include photos**. Including photos saves a separate copy of each participating doll’s cropped profile photo. Starting another session or changing a profile leaves saved memories and their photos intact.
+
 The app uses iOS file protection for this information. Depending on your settings, your device backup may include app data. See [what iCloud backs up](https://support.apple.com/en-us/108770). The developer cannot access or restore your saved nursery.
 
-## Sounds and notifications
+## Sounds, notifications and Live Activities
 
 The app plays sounds stored on your iPhone and does not record audio. Alerts are optional and off by default. If you enable them, your iPhone schedules notifications locally. Depending on your preview settings, a doll’s name and request may be visible on the Lock Screen.
 
+**Live Activity** is a separate option, off by default. When you turn it on, iOS can show the routine, doll names, requests and timers on the Lock Screen, Dynamic Island and connected devices that display Live Activities. People nearby may see them. Profile photos and your care log stay out of the Live Activity. To stop showing future sessions, turn off **Live Activity** in **Play settings → Lock Screen**.
+
 ## Your choices
 
-- To change a doll’s name or age group, tap **Edit** in **My nursery**, make your changes and tap **Save**.
-- To stop reminders on the Lock Screen, turn off **Alerts** in **My nursery**. You can also change notification permissions and previews in **Settings → Notifications → Reborn Simulator**.
+- To change a doll’s details, tap **Edit** in **My nursery**, make your changes and tap **Save**.
+- To remove a profile photo, tap **Edit → Remove photo → Save**. Your original stays in Photos. Any copies in your memory book stay there until you delete those memories.
+- To remove a memory and its photos, open **Memory book** in **My nursery**, select the entry, tap **Delete memory** and confirm. Repeat for each entry you want to delete. Your doll profiles stay the same.
+- To stop reminders on the Lock Screen, tap the gear in **My nursery** and turn off **Alerts** under **Lock Screen**. You can also change notification permissions and previews in **Settings → Notifications → Reborn Simulator**.
 - To replace your previous care log, start a new session.
-- To erase all local profiles, preferences and session data, choose **Delete App** on your iPhone. Offloading the app or removing its icon from the Home Screen leaves the data in place. Manage any existing device backups separately.
+- To erase all local profiles, preferences, session data, memories and photos saved by the app, choose **Delete App** on your iPhone. Offloading the app or removing its icon from the Home Screen leaves the data in place. Manage any existing device backups separately.
 
 ## Website and email support
 
