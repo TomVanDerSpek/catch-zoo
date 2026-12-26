@@ -18,7 +18,7 @@ Sleep de schuif heen en terug om de beweging te bekijken. Draai het papier met �
 
 ### Waar is mijn voortgang?
 
-De app bewaart één positie per ontwerp op dit apparaat. Open het ontwerp opnieuw met hetzelfde biljet om verder te gaan. Via de wereldbol op het startscherm kies je de taal.
+De app bewaart je voortgang op dit apparaat per ontwerp en biljet. Voor €100 en €200 houdt de app de twee series apart. Open het ontwerp opnieuw en kies hetzelfde biljet en dezelfde serie om verder te gaan. Via de wereldbol op het startscherm kies je de taal.
 
 ### Hoe herstel ik Premium?
 
@@ -50,7 +50,7 @@ Drag the slider back and forth to replay the movement. Drag the paper with one f
 
 ### Where is my progress?
 
-The app saves one position per design on this device. Reopen the design with the same banknote to continue. Tap the globe on the home screen to choose your language.
+The app saves your progress on this device for each design and banknote. For €100 and €200 notes, the two series have separate saved positions. To continue, reopen the design and select the same banknote and series. Tap the globe on the home screen to choose your language.
 
 ### How do I restore Premium?
 
@@ -82,7 +82,7 @@ Bewege den Regler vor und zurück. Ziehe mit einem Finger, um das Papier zu dreh
 
 ### Wo finde ich meinen Fortschritt?
 
-Die App speichert auf diesem Gerät einen Faltstand pro Modell. Öffne das Modell mit demselben Geldschein, um fortzufahren. Die Sprache wählst du über die Weltkugel auf dem Startbildschirm.
+Die App speichert deinen Fortschritt auf diesem Gerät für jedes Modell und jeden Geldschein getrennt. Bei 100- und 200-Euro-Scheinen unterscheidet sie auch zwischen den beiden Serien. Öffne das Modell erneut und wähle denselben Schein aus derselben Serie, um weiterzufalten. Die Sprache wählst du über die Weltkugel auf dem Startbildschirm.
 
 ### Wie stelle ich Premium wieder her?
 
@@ -114,7 +114,7 @@ Faites glisser le curseur dans les deux sens pour revoir le mouvement. Faites pi
 
 ### Où est ma progression ?
 
-L’app enregistre une position par modèle sur cet appareil. Rouvrez le modèle avec le même billet pour reprendre votre pliage. Pour choisir une langue, touchez le globe sur l’écran d’accueil.
+L’app enregistre votre progression sur cet appareil pour chaque modèle et chaque billet. Pour les billets de 100 et 200 €, les deux séries ont chacune leur propre progression. Pour reprendre votre pliage, rouvrez le modèle et choisissez le même billet de la même série. Pour choisir une langue, touchez le globe sur l’écran d’accueil.
 
 ### Comment restaurer Premium ?
 
@@ -146,7 +146,7 @@ Desliza el control en ambos sentidos para repasar el movimiento. Gira el papel c
 
 ### ¿Dónde está mi progreso?
 
-La app guarda una posición por modelo en este dispositivo. Abre el modelo con el mismo billete para continuar. Para elegir el idioma, toca el globo terráqueo de la pantalla de inicio.
+La app guarda en este dispositivo tu progreso con cada modelo y billete. Para los billetes de 100 y 200 €, guarda por separado el progreso de cada serie. Para continuar, vuelve a abrir el modelo y elige el mismo billete de la misma serie. Para elegir el idioma, toca el globo terráqueo de la pantalla de inicio.
 
 ### ¿Cómo restauro Premium?
 
@@ -178,7 +178,7 @@ Sposta il cursore avanti e indietro per rivedere il movimento. Trascina con un d
 
 ### Dove trovo i miei progressi?
 
-L’app salva su questo dispositivo una posizione per modello. Riapri il modello con la stessa banconota per continuare. Per cambiare lingua, tocca il globo nella schermata iniziale.
+L’app salva su questo dispositivo i progressi per ogni modello e banconota. Per le banconote da 100 e 200 € mantiene separati i progressi delle due serie. Per continuare, riapri il modello e scegli la stessa banconota della stessa serie. Per cambiare lingua, tocca il globo nella schermata iniziale.
 
 ### Come ripristino Premium?
 
@@ -210,7 +210,7 @@ Arraste o cursor para a frente e para trás para rever o movimento. Arraste o pa
 
 ### Onde fica o meu progresso?
 
-O app guarda uma posição por modelo neste dispositivo. Para continuar, abra o modelo de novo com a mesma nota. Toque no globo na tela inicial para escolher o idioma.
+O app guarda neste dispositivo o progresso de cada modelo para cada nota. No caso das notas de 100 e 200 €, guarda o progresso de cada série em separado. Para continuar, abra o modelo de novo e escolha a mesma nota da mesma série. Toque no globo na tela inicial para escolher o idioma.
 
 ### Como restaurar o Premium?
 
@@ -242,7 +242,7 @@ Ao comunicar um problema, indique o dispositivo, a versão do sistema, o modelo,
 
 ### 続きから折るには？
 
-作品ごとに1か所の中断位置がこのデバイスに保存されます。同じ作品を同じお札で開くと、続きから折れます。言語を選ぶには、ホーム画面の地球儀をタップします。
+作品とお札の種類ごとに、どこまで折ったかがこのデバイスに保存されます。100ユーロ札と200ユーロ札は、シリーズごとに別々に記録されます。続きから折るには、作品をもう一度開き、前回と同じ種類・シリーズのお札を選びます。言語を選ぶには、ホーム画面の地球儀をタップします。
 
 ### Premiumを復元するには？
 
@@ -274,7 +274,7 @@ Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com
 
 ### 如何接續上次的進度？
 
-每件作品會在這部裝置上儲存一個暫停位置。重新開啟同一件作品並選擇相同的紙鈔，即可接著摺。點一下主畫面的地球圖示即可選擇語言。
+App 會在這部裝置上依作品和紙鈔種類分別儲存進度。100 和 200 歐元紙鈔的兩種版別各有獨立的進度。重新開啟作品，選擇與上次相同的紙鈔和版別，即可接著摺。點一下主畫面的地球圖示即可選擇語言。
 
 ### 如何回復 Premium？
 
@@ -306,7 +306,7 @@ Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com
 
 ### 어떻게 이어서 접나요?
 
-이 기기에 작품별로 진행 위치가 한 곳씩 저장돼요. 같은 지폐로 작품을 다시 열면 이어서 접을 수 있어요. 언어를 선택하려면 홈 화면의 지구본을 탭하세요.
+이 기기에 작품과 지폐 종류별로 진행 상황이 저장돼요. 100유로와 200유로 지폐는 발행 시리즈별로 진행 상황이 따로 저장돼요. 이어서 접으려면 작품을 다시 열고 지난번과 같은 종류와 시리즈의 지폐를 선택하세요. 언어를 선택하려면 홈 화면의 지구본을 탭하세요.
 
 ### Premium을 어떻게 복원하나요?
 
@@ -338,7 +338,7 @@ Przesuwaj suwak w obu kierunkach, aby ponownie obejrzeć ruch. Obracaj papier je
 
 ### Gdzie znajdę swój postęp?
 
-Aplikacja zapisuje na tym urządzeniu jedną pozycję dla każdego modelu. Aby kontynuować, otwórz ponownie model z tym samym banknotem. Aby wybrać język, stuknij globus na ekranie głównym.
+Aplikacja zapisuje na tym urządzeniu postępy osobno dla każdego modelu i banknotu. W przypadku banknotów o nominałach 100 i 200 euro rozróżnia też obie serie. Aby kontynuować, otwórz ponownie model i wybierz ten sam banknot z tej samej serii. Aby wybrać język, stuknij globus na ekranie głównym.
 
 ### Jak odtworzyć Premium?
 
@@ -370,7 +370,7 @@ Hareketi tekrar izlemek için sürgüyü ileri geri kaydır. Kâğıdı tek parm
 
 ### Kaldığım yerden nasıl devam ederim?
 
-Uygulama her model için bu aygıta bir konum kaydeder. Devam etmek için modeli aynı banknotla tekrar aç. Dil seçmek için ana ekrandaki dünya simgesine dokun.
+Uygulama her model ve banknot için kaldığın yeri bu aygıta ayrı ayrı kaydeder. 100 ve 200 avroluk banknotların iki serisi için de ayrı kayıt tutar. Devam etmek için modeli yeniden aç ve aynı seriden aynı banknotu seç. Dil seçmek için ana ekrandaki dünya simgesine dokun.
 
 ### Premium’u nasıl geri yüklerim?
 
@@ -402,7 +402,7 @@ Dra reglaget fram och tillbaka för att se rörelsen igen. Dra i papperet med et
 
 ### Var sparas mina framsteg?
 
-Appen sparar en position per modell på den här enheten. Öppna modellen igen med samma sedel för att fortsätta. Tryck på jordgloben på hemskärmen för att välja språk.
+Appen sparar dina framsteg på den här enheten för varje modell och sedel. För 100- och 200-eurosedlar sparas framstegen separat för de två serierna. Öppna modellen igen och välj samma sedel ur samma serie för att fortsätta. Tryck på jordgloben på hemskärmen för att välja språk.
 
 ### Hur återskapar jag Premium?
 
@@ -434,7 +434,7 @@ Om du rapporterar ett problem anger du enhet, systemversion, modell, sedel och s
 
 ### أين يُحفظ تقدّمي؟
 
-يحفظ التطبيق موضعًا واحدًا لكل تصميم على هذا الجهاز. للمتابعة، افتح التصميم مجددًا بالورقة النقدية نفسها. اضغط على رمز الكرة الأرضية في الشاشة الرئيسية لاختيار اللغة.
+يحفظ التطبيق تقدّمك على هذا الجهاز لكل تصميم وورقة نقدية على حدة. وللأوراق النقدية من فئتَي 100 و200 يورو، يحفظ تقدّمك في كل من الإصدارين بشكل منفصل. للمتابعة، افتح التصميم مجددًا واختر الفئة والإصدار نفسيهما. اضغط على رمز الكرة الأرضية في الشاشة الرئيسية لاختيار اللغة.
 
 ### كيف أستعيد Premium؟
 
@@ -466,7 +466,7 @@ Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com
 
 ### Где сохраняется прогресс?
 
-Приложение сохраняет на этом устройстве одну позицию для каждой модели. Чтобы продолжить, снова откройте модель с той же купюрой. Выбрать язык можно с помощью значка глобуса на главном экране.
+Приложение сохраняет на этом устройстве прогресс для каждой модели и купюры. Для купюр в 100 и 200 евро прогресс сохраняется отдельно для каждой из двух серий. Чтобы продолжить, снова откройте модель и выберите ту же купюру той же серии. Выбрать язык можно с помощью значка глобуса на главном экране.
 
 ### Как восстановить Premium?
 

@@ -12,11 +12,11 @@ Je kunt de vouwlessen offline volgen zonder FoldGift-account. De ontwikkelaar ve
 
 ### Wat bewaart de app?
 
-FoldGift gebruikt de taal en regio van je apparaat om een taal en valuta voor te stellen. Je taalkeuze, favorieten, afgeronde modellen, laatste biljet en één vouwpositie per ontwerp blijven op je apparaat zodat je later verder kunt. De app deelt deze gegevens met niemand.
+FoldGift gebruikt de taal en regio van je apparaat om een taal en valuta voor te stellen. De app bewaart je taalkeuze, favorieten, afgeronde modellen en het laatst gekozen biljet op je apparaat. Voor elk ontwerp onthoudt de app per biljet en serie waar je bent gebleven. De app deelt deze gegevens met niemand.
 
 ### Hoe wis ik mijn gegevens?
 
-Tik nogmaals op het hartje om een favoriet te verwijderen. Als je een ontwerp afrondt, vervalt de bewaarde vouwpositie. Verwijder de app en de bijbehorende gegevens om alle lokale voortgang en instellingen te wissen. Een reservekopie van je apparaat kan nog een kopie bevatten.
+Tik nogmaals op het hartje om een favoriet te verwijderen. Als je een ontwerp afrondt, vervalt alleen de vouwpositie voor het gekozen biljet en de gekozen serie. Verwijder de app en de bijbehorende gegevens om alle lokale voortgang en instellingen te wissen. Een reservekopie van je apparaat kan nog een kopie bevatten.
 
 ### FoldGift Premium
 
@@ -40,11 +40,11 @@ You can follow the folding lessons offline without a FoldGift account. The devel
 
 ### What does the app save?
 
-FoldGift uses your device’s language and region to suggest a language and currency. To help you pick up where you left off, the app saves your language choice, favourites, completed designs, last banknote and one folding position per design on your device. The app shares none of this information with anyone.
+FoldGift uses your device’s language and region to suggest a language and currency. The app saves your language choice, favourites, completed designs and last selected banknote on your device. It saves your progress for each design separately by banknote and series. The app shares none of this information with anyone.
 
 ### How do I delete my data?
 
-Tap the heart again to remove a favourite. Finishing a design clears its saved position. Delete the app and its data to erase all local progress and settings. Device backups may still contain a copy.
+Tap the heart again to remove a favourite. Finishing a design clears only the position saved for that design with the selected banknote and series. Delete the app and its data to erase all local progress and settings. Device backups may still contain a copy.
 
 ### FoldGift Premium
 
@@ -68,11 +68,11 @@ Du kannst die Faltanleitungen offline und ohne FoldGift-Konto nutzen. Der Entwic
 
 ### Was speichert die App?
 
-FoldGift schlägt anhand der Sprache und Region deines Geräts eine Sprache und eine Währung vor. Damit du später weitermachen kannst, speichert die App deine Sprachwahl, Favoriten, fertigen Modelle, den letzten Geldschein und einen Fortschrittsstand pro Modell auf deinem Gerät. Die App gibt diese Daten an niemanden weiter.
+FoldGift schlägt anhand der Sprache und Region deines Geräts eine Sprache und eine Währung vor. Die App speichert deine Sprachwahl, deine Favoriten, die fertigen Modelle und den zuletzt gewählten Geldschein auf deinem Gerät. Für jedes Modell merkt sie sich getrennt nach Geldschein und Serie, wo du aufgehört hast. Die App gibt diese Daten an niemanden weiter.
 
 ### Wie lösche ich meine Daten?
 
-Tippe noch einmal auf das Herz, um einen Favoriten zu entfernen. Wenn du ein Modell abschließt, wird der gespeicherte Faltstand gelöscht. Lösche die App samt Daten, um alle lokalen Einstellungen und Fortschritte zu entfernen. Eine Kopie kann in einem Gerätebackup verbleiben.
+Tippe noch einmal auf das Herz, um einen Favoriten zu entfernen. Wenn du ein Modell abschließt, wird nur der Faltstand für dieses Modell mit dem gewählten Schein der jeweiligen Serie gelöscht. Lösche die App samt Daten, um alle lokalen Einstellungen und Fortschritte zu entfernen. Eine Kopie kann in einem Gerätebackup verbleiben.
 
 ### FoldGift Premium
 
@@ -96,11 +96,11 @@ Vous pouvez suivre les leçons hors ligne et sans compte FoldGift. Le développe
 
 ### Quelles données l’app conserve-t-elle ?
 
-FoldGift vous propose une langue et une devise selon les réglages de langue et de région de votre appareil. Pour que vous puissiez reprendre votre pliage, l’app y enregistre la langue choisie, vos favoris, les modèles terminés, le dernier billet et une position par modèle. L’app ne communique ces données à personne.
+FoldGift vous propose une langue et une devise selon les réglages de langue et de région de votre appareil. L’app enregistre sur votre appareil la langue choisie, vos favoris, les modèles terminés et le dernier billet sélectionné. Pour chaque modèle, elle mémorise votre progression séparément selon le billet et sa série. L’app ne communique ces données à personne.
 
 ### Comment effacer mes données ?
 
-Touchez à nouveau le cœur pour retirer un favori. Lorsque vous terminez un modèle, la position enregistrée est effacée. Supprimez l’app et ses données pour effacer votre progression et vos réglages locaux. Une sauvegarde de votre appareil peut en conserver une copie.
+Touchez à nouveau le cœur pour retirer un favori. Lorsque vous terminez un modèle, l’app efface uniquement la progression de ce modèle pour le billet et la série sélectionnés. Supprimez l’app et ses données pour effacer votre progression et vos réglages locaux. Une sauvegarde de votre appareil peut en conserver une copie.
 
 ### FoldGift Premium
 
@@ -124,11 +124,11 @@ Puedes seguir las lecciones sin conexión y sin una cuenta de FoldGift. El desar
 
 ### ¿Qué guarda la app?
 
-FoldGift utiliza el idioma y la región de tu dispositivo para sugerirte un idioma y una moneda. Para que puedas retomar el trabajo, la app guarda en el dispositivo el idioma elegido, tus favoritos, los modelos terminados, el último billete y una posición por modelo. La app no comparte estos datos con nadie.
+FoldGift utiliza el idioma y la región de tu dispositivo para sugerirte un idioma y una moneda. La app guarda en tu dispositivo el idioma elegido, tus favoritos, los modelos terminados y el último billete seleccionado. Para cada modelo recuerda por separado dónde te quedaste con cada billete y serie. La app no comparte estos datos con nadie.
 
 ### ¿Cómo borro mis datos?
 
-Vuelve a tocar el corazón para quitar un favorito. Al terminar un modelo se borra la posición guardada. Elimina la app y sus datos para borrar todo el progreso y los ajustes locales. Las copias de seguridad del dispositivo pueden conservar estos datos.
+Vuelve a tocar el corazón para quitar un favorito. Al terminar un modelo, solo se borra el progreso de ese modelo con el billete y la serie que elegiste. Elimina la app y sus datos para borrar todo el progreso y los ajustes locales. Las copias de seguridad del dispositivo pueden conservar estos datos.
 
 ### FoldGift Premium
 
@@ -152,11 +152,11 @@ Puoi seguire le lezioni offline senza un account FoldGift. Lo sviluppatore non r
 
 ### Quali dati salva l’app?
 
-FoldGift propone una lingua e una valuta in base alla lingua e alla zona del dispositivo. Per consentirti di riprendere la piegatura, l’app salva sul dispositivo la lingua scelta, i preferiti, i modelli completati, l’ultima banconota e una posizione per modello. L’app non condivide questi dati con nessuno.
+FoldGift propone una lingua e una valuta in base alla lingua e alla zona del dispositivo. L’app salva sul dispositivo la lingua scelta, i preferiti, i modelli completati e l’ultima banconota selezionata. Per ogni modello ricorda dove hai interrotto la piegatura, distinguendo le diverse banconote e serie. L’app non condivide questi dati con nessuno.
 
 ### Come elimino i miei dati?
 
-Tocca di nuovo il cuore per rimuovere un preferito. Quando completi un modello, l’app cancella la posizione salvata. Elimina l’app e i relativi dati per cancellare i progressi e le impostazioni locali. Un backup del dispositivo potrebbe conservarne una copia.
+Tocca di nuovo il cuore per rimuovere un preferito. Quando completi un modello, l’app cancella solo i progressi di quel modello relativi alla banconota e alla serie selezionate. Elimina l’app e i relativi dati per cancellare i progressi e le impostazioni locali. Un backup del dispositivo potrebbe conservarne una copia.
 
 ### FoldGift Premium
 
@@ -180,11 +180,11 @@ Pode seguir as lições sem internet e sem conta do FoldGift. O responsável pel
 
 ### O que fica guardado?
 
-O FoldGift usa o idioma e a região do dispositivo para sugerir um idioma e uma moeda. Para continuar de onde parou, ficam guardados no dispositivo o idioma escolhido, os favoritos, os modelos concluídos, a última nota e uma posição por modelo. O app não partilha esses dados com ninguém.
+O FoldGift usa o idioma e a região do dispositivo para sugerir um idioma e uma moeda. O app guarda no dispositivo o idioma escolhido, os favoritos, os modelos concluídos e a última nota selecionada. Para cada modelo, guarda em separado o progresso com cada nota e série. O app não partilha esses dados com ninguém.
 
 ### Como apagar os meus dados?
 
-Toque de novo no coração para remover um favorito. Ao concluir um modelo, a posição guardada é apagada. Para apagar todo o progresso e as preferências locais, elimine o app e os seus dados. As cópias de segurança do dispositivo podem conservar esses dados.
+Toque de novo no coração para remover um favorito. Ao concluir um modelo, só é apagado o progresso desse modelo com a nota e a série selecionadas. Para apagar todo o progresso e as preferências locais, elimine o app e os seus dados. As cópias de segurança do dispositivo podem conservar esses dados.
 
 ### FoldGift Premium
 
@@ -208,11 +208,11 @@ Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com
 
 ### アプリには何が保存されますか？
 
-FoldGiftは、デバイスの言語と地域の設定をもとに言語と通貨を提案します。続きから折れるよう、選んだ言語、お気に入り、完成した作品、最後に使ったお札、作品ごとに1か所の中断位置をデバイスに保存します。これらの情報を外部と共有することはありません。
+FoldGiftは、デバイスの言語と地域の設定をもとに言語と通貨を提案します。選んだ言語、お気に入り、完成した作品、最後に選んだお札をデバイスに保存します。作品ごとに、お札の種類やシリーズを区別して、どこまで折ったかを記録します。これらの情報を外部と共有することはありません。
 
 ### データを削除するには？
 
-お気に入りから削除するには、ハートをもう一度タップします。作品を完成させると、中断位置が消去されます。アプリとそのデータを削除すると、デバイス上のすべての進み具合と設定が消去されます。デバイスのバックアップにはコピーが残ることがあります。
+お気に入りから削除するには、ハートをもう一度タップします。作品を完成させると、その作品で選んだお札の種類とシリーズに対応する中断位置だけが消去されます。アプリとそのデータを削除すると、デバイス上のすべての進み具合と設定が消去されます。デバイスのバックアップにはコピーが残ることがあります。
 
 ### FoldGift Premium
 
@@ -236,11 +236,11 @@ Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com
 
 ### App 會儲存哪些資料？
 
-FoldGift 會依照裝置的語言與地區設定建議語言和幣別。為了讓您接續上次的進度，App 會在裝置上儲存您選擇的語言、我的最愛、已完成的作品、上次使用的紙鈔，以及每件作品的一個暫停位置。App 不會與任何人分享這些資料。
+FoldGift 會依照裝置的語言與地區設定建議語言和幣別。App 會在裝置上儲存您選擇的語言、我的最愛、已完成的作品和上次選擇的紙鈔。每件作品的進度都會依紙鈔種類和版別分開儲存。App 不會與任何人分享這些資料。
 
 ### 如何刪除資料？
 
-再點一次愛心即可從我的最愛移除作品。完成作品後，已儲存的暫停位置就會清除。刪除 App 及其資料即可清除本機所有進度和設定。裝置備份中可能仍保有副本。
+再點一次愛心即可從我的最愛移除作品。完成作品後，只會清除該作品中所選紙鈔及版別的進度。刪除 App 及其資料即可清除本機所有進度和設定。裝置備份中可能仍保有副本。
 
 ### FoldGift Premium
 
@@ -264,11 +264,11 @@ FoldGift 계정 없이 오프라인으로 종이접기 수업을 이용할 수 �
 
 ### 앱에는 어떤 정보가 저장되나요?
 
-FoldGift는 기기의 언어와 지역 설정을 바탕으로 언어와 통화를 제안합니다. 이어서 접을 수 있도록 선택한 언어, 즐겨찾기, 완성한 작품, 마지막으로 사용한 지폐, 작품별 진행 위치 한 곳을 기기에 저장합니다. 앱은 이 정보를 누구와도 공유하지 않습니다.
+FoldGift는 기기의 언어와 지역 설정을 바탕으로 언어와 통화를 제안합니다. 앱은 선택한 언어, 즐겨찾기, 완성한 작품, 마지막으로 선택한 지폐를 기기에 저장합니다. 작품마다 지폐 종류와 발행 시리즈별로 어디까지 접었는지 따로 기록합니다. 앱은 이 정보를 누구와도 공유하지 않습니다.
 
 ### 데이터는 어떻게 삭제하나요?
 
-하트를 다시 탭하면 즐겨찾기에서 삭제됩니다. 작품을 완성하면 저장된 진행 위치가 지워집니다. 앱과 앱 데이터를 삭제하면 기기에 저장된 모든 진행 상황과 설정이 지워집니다. 기기 백업에는 사본이 남아 있을 수 있습니다.
+하트를 다시 탭하면 즐겨찾기에서 삭제됩니다. 작품을 완성하면 해당 작품에서 선택한 지폐와 발행 시리즈에 대한 진행 기록만 지워집니다. 앱과 앱 데이터를 삭제하면 기기에 저장된 모든 진행 상황과 설정이 지워집니다. 기기 백업에는 사본이 남아 있을 수 있습니다.
 
 ### FoldGift Premium
 
@@ -292,11 +292,11 @@ Z lekcji możesz korzystać offline bez konta FoldGift. Deweloper nie zbiera dan
 
 ### Co zapisuje aplikacja?
 
-Na podstawie języka i regionu urządzenia FoldGift proponuje język i walutę. Aby ułatwić powrót do zajęć, aplikacja zapisuje na urządzeniu wybrany język, ulubione i ukończone modele, ostatni banknot oraz jedną pozycję w każdym modelu. Nikomu nie udostępnia tych informacji.
+Na podstawie języka i regionu urządzenia FoldGift proponuje język i walutę. Aplikacja zapisuje na urządzeniu wybrany język, ulubione i ukończone modele oraz ostatnio wybrany banknot. Dla każdego modelu zapamiętuje postępy osobno dla każdego banknotu i każdej serii. Nikomu nie udostępnia tych informacji.
 
 ### Jak usunąć swoje dane?
 
-Ponownie stuknij serce, aby usunąć model z ulubionych. Ukończenie modelu usuwa zapisaną pozycję. Usuń aplikację wraz z danymi, aby wymazać wszystkie lokalne postępy i ustawienia. Kopia może pozostać w backupach urządzenia.
+Ponownie stuknij serce, aby usunąć model z ulubionych. Po ukończeniu modelu aplikacja usuwa tylko postępy zapisane dla tego modelu z wybranym banknotem z danej serii. Usuń aplikację wraz z danymi, aby wymazać wszystkie lokalne postępy i ustawienia. Kopia może pozostać w backupach urządzenia.
 
 ### FoldGift Premium
 
@@ -320,11 +320,11 @@ Dersleri FoldGift hesabı olmadan çevrimdışı takip edebilirsin. Geliştirici
 
 ### Uygulama neleri kaydeder?
 
-FoldGift, aygıtının diline ve bölgesine göre bir dil ve para birimi önerir. Kaldığın yerden devam edebilmen için dil seçimin, favorilerin, tamamladığın modeller, son banknotun ve her modelde kaldığın tek bir nokta aygıtına kaydedilir. Uygulama bu bilgileri kimseyle paylaşmaz.
+FoldGift, aygıtının diline ve bölgesine göre bir dil ve para birimi önerir. Uygulama dil seçimini, favorilerini, tamamladığın modelleri ve son seçtiğin banknotu aygıtına kaydeder. Her modelde kaldığın yeri banknota ve seriye göre ayrı ayrı saklar. Uygulama bu bilgileri kimseyle paylaşmaz.
 
 ### Verilerimi nasıl silerim?
 
-Bir modeli favorilerden çıkarmak için kalbe tekrar dokun. Modeli bitirdiğinde kayıtlı konumu silinir. Tüm yerel ilerlemeyi ve ayarları silmek için uygulamayı verileriyle birlikte sil. Aygıt yedeklerinde bir kopya kalabilir.
+Bir modeli favorilerden çıkarmak için kalbe tekrar dokun. Bir modeli bitirdiğinde yalnızca o modelde seçtiğin banknota ve seriye ait ilerleme kaydı silinir. Tüm yerel ilerlemeyi ve ayarları silmek için uygulamayı verileriyle birlikte sil. Aygıt yedeklerinde bir kopya kalabilir.
 
 ### FoldGift Premium
 
@@ -348,11 +348,11 @@ Du kan följa viklektionerna offline utan ett FoldGift-konto. Utvecklaren samlar
 
 ### Vad sparar appen?
 
-FoldGift använder enhetens språk och region för att föreslå språk och valuta. För att du ska kunna fortsätta där du slutade sparar appen ditt språkval, dina favoriter, färdiga modeller, den senaste sedeln och en position per modell på din enhet. Appen delar inte de här uppgifterna med någon.
+FoldGift använder enhetens språk och region för att föreslå språk och valuta. Appen sparar ditt språkval, dina favoriter, färdiga modeller och den senast valda sedeln på din enhet. För varje modell sparar appen var du slutade, separat för varje sedel och serie. Appen delar inte de här uppgifterna med någon.
 
 ### Hur raderar jag mina uppgifter?
 
-Tryck på hjärtat igen för att ta bort en favorit. När du slutför en modell raderas den sparade positionen. Radera appen och dess data för att ta bort alla lokala framsteg och inställningar. Det kan fortfarande finnas en kopia i enhetens säkerhetskopior.
+Tryck på hjärtat igen för att ta bort en favorit. När du slutför en modell raderas bara den sparade positionen för den modellen med den valda sedeln och serien. Radera appen och dess data för att ta bort alla lokala framsteg och inställningar. Det kan fortfarande finnas en kopia i enhetens säkerhetskopior.
 
 ### FoldGift Premium
 
@@ -376,11 +376,11 @@ Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com
 
 ### ماذا يحفظ التطبيق؟
 
-يستخدم FoldGift لغة جهازك ومنطقته لاقتراح لغة وعملة. كي تتمكن من المتابعة من حيث توقفت، يحفظ التطبيق على جهازك اللغة المختارة والمفضلة والتصاميم المكتملة وآخر ورقة نقدية وموضعًا واحدًا لكل تصميم. لا يشارك التطبيق هذه المعلومات مع أي جهة.
+يستخدم FoldGift لغة جهازك ومنطقته لاقتراح لغة وعملة. يحفظ التطبيق على جهازك اللغة التي اخترتها والمفضلة والتصاميم المكتملة وآخر ورقة نقدية اخترتها. ولكل تصميم، يحفظ موضع توقّفك لكل فئة وإصدار من الأوراق النقدية على حدة. لا يشارك التطبيق هذه المعلومات مع أي جهة.
 
 ### كيف أحذف بياناتي؟
 
-اضغط على القلب مجددًا لإزالة تصميم من المفضلة. عند إكمال تصميم يُحذف موضعه المحفوظ. احذف التطبيق وبياناته لمسح كل التقدّم والإعدادات المحلية. قد تبقى نسخة ضمن النسخ الاحتياطية للجهاز.
+اضغط على القلب مجددًا لإزالة تصميم من المفضلة. عند إكمال تصميم، يُحذف فقط موضع توقّفك في هذا التصميم للفئة والإصدار اللذين اخترتهما. احذف التطبيق وبياناته لمسح كل التقدّم والإعدادات المحلية. قد تبقى نسخة ضمن النسخ الاحتياطية للجهاز.
 
 ### FoldGift Premium
 
@@ -404,11 +404,11 @@ Tom van der Spek · [pavement.gaming@gmail.com](mailto:pavement.gaming@gmail.com
 
 ### Что сохраняет приложение?
 
-FoldGift предлагает язык и валюту с учётом языка и региона устройства. Чтобы вы могли продолжить с места остановки, приложение сохраняет на устройстве выбранный язык, избранное, готовые модели, последнюю купюру и одну позицию для каждой модели. Приложение никому не передаёт эти сведения.
+FoldGift предлагает язык и валюту с учётом языка и региона устройства. Приложение сохраняет на устройстве выбранный язык, избранное, готовые модели и последнюю выбранную купюру. Для каждой модели оно запоминает, где вы остановились, отдельно для каждой купюры и серии. Приложение никому не передаёт эти сведения.
 
 ### Как удалить мои данные?
 
-Снова нажмите на сердечко, чтобы убрать модель из избранного. Когда вы закончите модель, сохранённая позиция исчезнет. Удалите приложение вместе с данными, чтобы стереть с устройства весь прогресс и настройки. Копии могут остаться в резервных копиях устройства.
+Снова нажмите на сердечко, чтобы убрать модель из избранного. Когда вы закончите модель, приложение удалит только запись о ходе работы над этой моделью с выбранной купюрой соответствующей серии. Удалите приложение вместе с данными, чтобы стереть с устройства весь прогресс и настройки. Копии могут остаться в резервных копиях устройства.
 
 ### FoldGift Premium
 
