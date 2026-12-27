@@ -28,6 +28,12 @@ Tap **Routine** in **My nursery**. **Free play** repeats until time runs out. **
 
 **Edit → Personality** changes the pace and adds a favorite moment to each guided routine. Calm dolls like a song, curious dolls look around, cuddly dolls like a hug and restless dolls like a gentle sway. Tap **Save** to keep your changes. With sounds on, you can preview the reactions at the bottom of the editor.
 
+## Can I choose a different portrait?
+
+In version 1.6, tap a name in the first step of the welcome guide. Pick a portrait and an age, then tap **Peekaboo!** to play. Use **Name, personality & photo** to edit the rest of the profile. Tap the other name to customize your second doll. On the next screen, choose who joins the session.
+
+You can also open **My nursery → Edit → Appearance**, pick one of six portraits and tap **Save**. Both dolls can use the same illustration and still have their own voices. A profile photo takes priority during play. When you share a card without photos, it uses the illustrations saved for that session. Earlier pages keep their original portraits.
+
 ## Can I use my own photo?
 
 Tap **Edit → Choose photo**. Choose an image with your doll in the center and check the preview before you tap **Save**. If the photo is stored in iCloud you may need an internet connection to import it. Tap **Remove photo** and save to restore the illustration. The original stays in Photos. Photos already saved in your memory book stay with their entries.
@@ -38,11 +44,27 @@ Tap the gear in **My nursery** to open **Play settings**. Choose 5, 10, 20 or 30
 
 Under **While playing**, switch off **Show timers** to hide countdowns while the session continues. You can also change **Gentle vibrations** and **Keep screen awake**. Keeping the screen awake uses more battery. Auto-Lock returns when you pause, leave the app or finish.
 
-## Why do I hear only one sound for two requests?
+## How can I play hands-free?
 
-When both dolls ask at the same time, the open app plays their calls one at a time if both are still waiting. On the Lock Screen, you hear one sound for the pair. Tap a waiting doll’s portrait in the app to replay the call. **Care log** also lets you replay a call and check which requests you’ve answered.
+In version 1.6, open **Play settings → Voice Control** for examples using your dolls’ names. Turn on **Settings → Accessibility → Voice Control** on your iPhone and select English. With the buttons on screen, try “Tap Done Mia”, “Tap Wait Noah”, “Tap Pause” or “Tap Resume”. You can also use “one” and “two” for the first and second doll. Say “Show names” to check the available controls.
 
-For a longer call, choose **Extended** in **Play settings**. **Repeat while waiting** can repeat unanswered calls after 15 and 30 seconds. **Background sounds** adds soft audio for each routine. Both options work while the app is open. If you hear nothing, check **Sounds**, Silent mode, volume and any connected headphones or Bluetooth speakers.
+Under **Play settings → Doll vibrations**, try each doll’s pattern. Choose one, two or three taps or turn off that doll’s request pattern. **Gentle vibrations** controls both request patterns and feedback after a tap. Patterns work with the app open, even with sounds off. Your iPhone controls vibration for notifications.
+
+## What happens when two dolls call together?
+
+In version 1.6, try **Play settings → Preview both calls**. When both dolls ask at the same time, you can hear one voice followed by the other, even with Extended calls. The open app skips any remaining calls for a doll you’ve already answered. On the Lock Screen, a single alert sound includes both voices, and each notification has its own buttons. In version 1.4 you’ll hear only one voice for a simultaneous Lock Screen alert.
+
+If requests come at different times less than ten seconds apart, the second alert is quiet. Tap a waiting doll’s portrait in the app to replay the call. **Care log** also lets you replay a call and check which requests you’ve answered.
+
+For a longer call, choose **Extended** in **Play settings**. **Repeat while waiting** can repeat unanswered calls after 15 and 30 seconds. **Background sounds** adds soft audio for each routine. Both options work while the app is open.
+
+## Why can’t I hear a call?
+
+Turn on **Play settings → Sounds**. The speaker button during play changes the same setting, which stays in effect for future sessions.
+
+In version 1.6, tap **Preview both calls** and check the media volume and audio output below the button. With Sounds on, the open app plays audio even in Silent mode. To play quietly, turn off **Sounds** in the app.
+
+Use Control Center to raise the volume or switch from headphones to the iPhone speaker. In version 1.4, also turn off Silent mode. Silent mode and Focus can still quiet Lock Screen notifications in both versions.
 
 ## How do I get requests on the Lock Screen?
 
@@ -69,3 +91,7 @@ To finish early, tap **End** and confirm **End session**. After you choose **Bac
 Complete at least one request. On the end screen, tap **Save this memory** before you leave. If a participating doll has a profile photo, choose **Save without photos** or **Include photos**. Your memory keeps the date, routine, doll names and highlights even after you start a new session.
 
 To revisit a memory, tap **Memory book** in **My nursery** and open an entry. To remove the summary and any photos saved with it, tap **Delete memory** and confirm. Your doll profiles stay the same.
+
+## Can I share just the card?
+
+In version 1.6, tap **Preview card** on the end screen or in a saved memory. If you can still undo the last action, wait a few seconds. Each preview starts with illustrations and no doll names. Turn on **Include names** or **Include photos** if you want to show them. You can also select a photo just for this card. Check the picture and date before you tap **Share card**. Sharing leaves your book and profiles unchanged.

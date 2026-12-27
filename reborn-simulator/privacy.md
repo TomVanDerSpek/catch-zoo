@@ -1,24 +1,28 @@
 # Reborn Simulator privacy policy
 
-Last updated December 26, 2026
+Last updated December 27, 2026
 
-Reborn Simulator is an iPhone app by Tom van der Spek. You can play offline without an account. The app does not send your doll profiles, photos, play settings, care log or saved memories to the developer or other companies. It has no ads, analytics tools or tracking.
+Reborn Simulator is an iPhone app by Tom van der Spek. You can play offline without an account. The app stores your nursery and memories on your iPhone. The developer does not receive your profiles, photos, settings, care log or memories through the app. You decide whether to share a memory card and where to send it. The app has no ads, analytics tools or tracking.
 
 [Your choices](#your-choices) · [Contact and privacy rights](#contact-and-privacy-rights) · [Reborn Simulator support](support.md)
 
 ## What stays on your iPhone
 
-**Doll profiles and preferences.** You can keep the example names or choose your own. The app saves each doll’s name, age group and personality, along with which dolls you select. It remembers whether you dismissed the welcome guide and whether to keep the screen awake during play. It also saves your routine, pace, timer, sound, vibration and alert settings. These stay on your iPhone until you change them or delete the app.
+**Doll profiles and preferences.** You can keep the example names or choose your own. The app saves each doll’s name, age group, portrait choice and personality, along with which dolls you select. It remembers whether you dismissed the welcome guide and whether to keep the screen awake during play. It also saves your routine, pace, timer, sound, vibration and alert settings. These stay on your iPhone until you change them or delete the app.
 
 **Optional photos.** The system photo picker lets you choose an image without giving the app access to your entire library. The app saves a small square copy with your doll’s profile. It discards the original image metadata, including location information. The app does not upload photos or attach them to notifications.
 
 **Session and care log.** To restore your session and show your care log, the app saves each doll’s requests, your responses, their timing and whether you paused. The log can include the names used during that session. Starting a new session replaces the previous session and its log.
 
-**Memory book.** The app adds an entry only when you choose **Save this memory**. Each entry keeps the date and time, routine, doll names, age groups and a count of each activity you completed. If the dolls have profile photos, you can choose **Save without photos** or **Include photos**. Including photos saves a separate copy of each participating doll’s cropped profile photo. Starting another session or changing a profile leaves saved memories and their photos intact.
+**Memory book.** The app adds an entry only when you choose **Save this memory**. Each entry keeps the date and time, routine, doll names, age groups, chosen illustrations and a count of each activity you completed. If the dolls have profile photos, you can choose **Save without photos** or **Include photos**. Including photos saves a separate copy of each participating doll’s cropped profile photo. Starting another session or changing a profile leaves saved memories and their photos intact.
+
+**Memory cards in version 1.6.** A memory can include up to two moments from your session and which doll took part in each. The card preview shows illustrations, the routine and the date. Names and photos are off by default. You can include either or both. A picture chosen just for a card stays out of your profile and book. If you share a card, the destination you choose in the iPhone share sheet receives a picture of that card. Deleting a memory does not remove copies you shared or saved elsewhere.
 
 The app uses iOS file protection for this information. Depending on your settings, your device backup may include app data. See [what iCloud backs up](https://support.apple.com/en-us/108770). The developer cannot access or restore your saved nursery.
 
 ## Sounds, notifications and Live Activities
+
+**Voice Control and vibrations in version 1.6.** Voice Control is an optional iPhone accessibility feature. Reborn Simulator provides labels for the buttons and does not access your microphone. Your vibration choices for each doll stay on your iPhone.
 
 The app plays sounds stored on your iPhone and does not record audio. Alerts are optional and off by default. If you enable them, your iPhone schedules notifications locally. Depending on your preview settings, a doll’s name and request may be visible on the Lock Screen.
 
