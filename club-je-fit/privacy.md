@@ -10,6 +10,8 @@ De app bewaart je loopdoel, beschikbare dagen, andere activiteiten, geplande tra
 
 Je kiest zelf welke gegevens Club Je Fit mag lezen. De app gebruikt trainingen, afstand, duur, snelheid en hartslag om je schema te maken, trainingen te vergelijken en je hartslagzones te berekenen. VO₂max-metingen laten zien hoe je conditie verandert. Rusthartslag, hartslagvariabiliteit, inspanningsscores en optionele slaapgegevens geven context bij je herstel. Ontbreekt een inspanningsscore, dan kan de app je inspanning op basis van je hartslag schatten. Die schatting blijft op je toestel. In het Clubhuis leveren trainingen routepunten op. Het Wandelbakje gebruikt je loop- en wandelafstand om extra punten bij te houden.
 
+Voor **Looptechniek** kun je apart toestemming geven om hardloopvermogen, paslengte, grondcontacttijd en verticale oscillatie te lezen. De app vergelijkt buitenlopen die qua afstand en tempo op elkaar lijken. Kies je een vast paar schoenen voor een sport, dan houdt de app op je iPhone bij voor welke trainingen je dat paar gebruikt, hoelang en over welke afstand. Ontbreekt de afstand, dan telt de training wel mee als gebruik.
+
 Schakel je de vergelijking met leeftijdsgenoten in, dan kan de app je geboortedatum en geslacht uit Apple Gezondheid gebruiken voor die vergelijking. Voor de medaillekast gebruikt de app je leeftijd als je geboortedatum beschikbaar is. Je kunt ook zelf een leeftijdsgroep kiezen. De vergelijkingen gebeuren op je apparaat.
 
 Voor het bekijken van de GPS-route van een opgenomen training vraagt de app apart toestemming. Tijdens het bekijken laadt de app de coördinaten in het geheugen.
@@ -20,9 +22,9 @@ Als de toegang aanstaat, kan je iPhone de activiteit en de dag van een geopende 
 
 ## Op je Apple Watch
 
-Je kunt geplande looptrainingen laten klaarzetten in Work-out op je gekoppelde Apple Watch. Start je een survivalrun in Club Je Fit, dan kan je horloge je hartslag en, met locatietoestemming, je afstand en route registreren.
+Je kunt geplande looptrainingen laten klaarzetten in Work-out op je gekoppelde Apple Watch. Je gekoppelde Watch ontvangt voor de komende zeven dagen de soort, tijd, duur, het doel en een afspraakcode van openstaande survivalafspraken. Bij een opname zonder route gebruikt Club Je Fit geen locatie en meet de app geen afstand. Bij een opname met route kan de Watch met jouw locatietoestemming de afstand en route vastleggen. Bij beide keuzes kan de Watch je hartslag meten.
 
-Je Watch gebruikt tijdens de opname je polsbewegingen en de beschikbare gps-snelheid om het begin en einde van hinderniscombi’s te schatten. Je horloge verwerkt de bewegingsmetingen zelf en bewaart de tussenstand tijdelijk om een onderbroken opname te kunnen hervatten. Bij het opslaan schrijft de Watch-app de training, de beschikbare metingen, de route en de geschatte tijdvakken met jouw toestemming naar Apple Gezondheid. Pas je de tijdvakken achteraf aan, dan blijven je correcties op je iPhone. De oorspronkelijke training in Gezondheid blijft intact.
+Je Watch gebruikt tijdens de opname je polsbewegingen en de beschikbare gps-snelheid om het begin en einde van hinderniscombi’s te schatten. Je horloge verwerkt de bewegingsmetingen zelf en bewaart de tussenstand tijdelijk om een onderbroken opname te kunnen hervatten. Bij het opslaan schrijft de Watch-app de training, de beschikbare metingen, de eventuele route, de gekozen koppeling en de geschatte tijdvakken met jouw toestemming naar Apple Gezondheid. Pas je de tijdvakken achteraf aan, dan blijven je correcties op je iPhone. Ook je trainingsnotities en zelf ingevulde duur blijven daar. De oorspronkelijke training in Gezondheid blijft intact.
 
 ## Toegang wijzigen en gegevens verwijderen
 
@@ -30,7 +32,9 @@ In de Gezondheid-app kun je per gegevenstype de toegang van Club Je Fit aanpasse
 
 ## Feedback over de app
 
-Via **Profiel → Feedback geven** kun je een idee delen of een probleem melden. Pas als je op **Feedback versturen** tikt, stuurt de app je bericht, de gekozen categorie en de appversie naar een privékanaal van de ontwikkelaar in Slack. De ontwikkelaar gebruikt deze informatie om je melding te onderzoeken en de app te verbeteren. De app voegt geen profielgegevens, trainingen of gegevens uit Apple Gezondheid toe. Vermeld zelf ook geen persoonlijke of medische gegevens.
+In de App Store-versie van Club Je Fit 1.0.3 opent **Profiel → Feedback geven → Naar ondersteuning** de hulppagina. De app verstuurt daarbij geen bericht. Je kunt zelf per e-mail contact opnemen.
+
+In versies met een feedbackformulier stuurt de app pas als je op **Feedback versturen** tikt je bericht, de gekozen categorie en de appversie naar een privékanaal van de ontwikkelaar in Slack. De ontwikkelaar gebruikt deze informatie om je melding te onderzoeken en de app te verbeteren. De app voegt geen profielgegevens, trainingen of gegevens uit Apple Gezondheid toe. Vermeld zelf ook geen persoonlijke of medische gegevens.
 
 Als je de app verwijdert, blijft je verstuurde bericht in Slack staan. Wil je het laten verwijderen? Mail dan de ontwikkelaar met de datum en een korte omschrijving van je bericht.
 
@@ -56,6 +60,6 @@ Mail Tom van der Spek als je een vraag hebt of wilt dat je eerdere supportberich
 
 Deze openbare pagina staat op GitHub. Bij een bezoek verwerkt GitHub gegevens over dat bezoek volgens zijn eigen privacyverklaring. [Privacyverklaring van GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-Geldig voor Club Je Fit 1.0, 1.0.1 en de TestFlight-versie 1.0.2. Feedback geven kan vanaf 1.0.1. De vrijwillige proef met de planner is alleen beschikbaar in de TestFlight-versie van 1.0.2.
+Deze verklaring geldt voor Club Je Fit 1.0 tot en met 1.0.3. De vrijwillige proef met de planner is alleen beschikbaar in de speciale TestFlight-build van 1.0.2. De App Store-versie van 1.0.3 bevat geen Firebase.
 
 [Hulp bij Club Je Fit](./support.md)
